@@ -1,0 +1,19 @@
+{
+  "name": "iasmartcommerce-plugins",
+  "owner": {
+    "name": "IASmartCommerce",
+    "email": "iasmartcommerce@hiberus.com"
+  },
+  "metadata": {
+    "description": "Marketplace interno de agent plugins para GitHub Copilot",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "conductor-salesforce",
+      "description": "Spec-Driven Development pipeline for Salesforce. Orchestrator delegates to subagents following OpenSpec. Includes Salesforce best-practice instruction templates.",
+      "version": "1.0.0",
+      "source": "."
+    }
+  ]
+}
